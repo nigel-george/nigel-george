@@ -1,6 +1,6 @@
 # Hi, I'm Nigel George 👋 
 
-### Data Scientist | Data Engineer | Backend Engineer | Python · SQL · dbt · AWS
+### Software Engineer | Backend & Data Engineer | Python · SQL · dbt · AWS
 📍 Based in Winnipeg, MB (Open to Remote, Hybrid, & Relocation across Canada)  
 🇨🇦 Canadian Permanent Resident (PR) | 🚗 Valid Canadian Driving Licence
 
@@ -8,7 +8,7 @@ Data and backend software engineer with over 5 years of professional experience 
 
 My background combines heavy production database engineering with postgraduate specialization in Artificial Intelligence & Data Science. I approach data systems from the infrastructure layer up—focusing on building secure, efficient, and intelligent pipelines.
 
-Open to Data Scientist, Data Engineer, Analytics Engineer, and Backend Developer roles in Winnipeg and remote-Canada positions. Happy to connect with engineers, hiring managers, and data teams.
+Open to Data Scientist, Data Engineer, Analytics Engineer, and Backend Developer roles in Winnipeg and remote Canada positions. Happy to connect with engineers, hiring managers, and data teams.
 
 ---
 
